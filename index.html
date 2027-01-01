@@ -306,6 +306,57 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
 .wa-float{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;background:var(--wa);color:#fff;border-radius:999px;padding:13px 18px;display:none;align-items:center;gap:8px;font-weight:700;text-decoration:none;box-shadow:0 12px 28px -10px rgba(0,0,0,.4)}
 .wa-float svg{width:20px;height:20px;fill:#fff}
 @media (max-width:820px){.wa-float{display:inline-flex;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s ease,transform .2s ease}.wa-float.show{opacity:1;transform:none;pointer-events:auto}}
+/* ---------- con vida ---------- */
+:root{--hot:#d42c68;--melo:#ffb3a0;--lila:#d3c1f3}
+.hero-bg{animation:respira 16s ease-in-out infinite alternate}
+@keyframes respira{to{transform:scale(1.07)}}
+.hero-date{justify-self:start;background:var(--hot);color:#fff;border-radius:16px;padding:11px 16px;font-size:1rem;line-height:1.35}
+.hero-date b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.live{display:grid;justify-items:start;align-content:end;gap:8px;min-height:52px;margin-bottom:18px}
+.live p{background:#fff;color:var(--ink);border-radius:5px 18px 18px 18px;padding:10px 15px;font-size:1rem;line-height:1.35;max-width:300px;margin:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);animation:llega .45s cubic-bezier(.2,1.3,.4,1)}
+@keyframes llega{from{transform:translateY(26px) scale(.9);opacity:0}}
+@media (max-width:899px){.live p:not(:last-child){display:none}}
+@media (min-width:900px){.live{position:absolute;right:24px;bottom:56px;width:330px;min-height:0;margin:0;gap:10px}.live p{font-size:1.1rem;padding:13px 18px;max-width:330px}.live p:nth-child(even){justify-self:end;background:var(--pink)}}
+.cinta{background:var(--hot);color:#fff;overflow:hidden;padding:15px 0;position:relative;z-index:3}
+.cinta div{display:flex;width:max-content;animation:corre 46s linear infinite}
+.cinta span{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(1.35rem,3vw,2rem);white-space:nowrap;display:flex;align-items:center}
+.cinta span::after{content:"";width:13px;height:13px;border-radius:50%;background:var(--melo);margin:0 26px}
+@keyframes corre{to{transform:translateX(-50%)}}
+.ciclo{list-style:none;margin:34px 0 22px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ciclo li{background:var(--blush);border-radius:26px;padding:24px 22px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;transition:background .35s,color .35s,transform .35s}
+.ciclo span{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1;color:var(--berry)}
+.ciclo p{font-size:1.1rem;line-height:1.4}
+.ciclo li.on{background:var(--berry-deep);color:#fff;transform:translateY(-10px)}.ciclo li.on span{color:var(--pink)}
+.ciclo.roto li{background:var(--pink);transform:none;color:var(--ink)}.ciclo.roto li span{color:var(--berry-deep)}
+.ciclo.roto li:nth-child(2){background:var(--melo)}.ciclo.roto li:nth-child(3){background:var(--lila)}.ciclo.roto li:nth-child(4){background:var(--hot);color:#fff}.ciclo.roto li:nth-child(4) span{color:#fff}
+.ciclo.roto p{animation:llega .4s ease-out}
+#romper{font-size:1.1rem;padding:18px 32px}
+@media (max-width:820px){.ciclo{grid-template-columns:1fr 1fr}.ciclo li{min-height:200px;padding:18px}.ciclo p{font-size:1rem}.ciclo li.on{transform:none}}
+@media (min-width:901px){.apps{align-items:center;min-height:640px;max-width:1120px}.apps figure,.apps figure.mid{margin:0;flex:0 1 190px;cursor:pointer;transition:flex-basis .55s cubic-bezier(.3,1,.4,1)}.apps figure.act{flex-basis:276px}.apps figure:not(.act) figcaption{color:var(--muted)}}
+.theme{transition:transform .25s}.theme:hover{transform:translateY(-5px)}
+.theme.now{background:linear-gradient(150deg,#e8417c,#b01c50 60%,#8c1a44);}
+.theme.now .when,.theme.now li span,.theme.now p{color:#ffe6ee}
+.theme.now h3{font-size:clamp(3rem,8vw,5.2rem);line-height:.92}
+.theme:nth-child(2){background:var(--melo)}.theme:nth-child(3){background:var(--lila)}
+.theme:nth-child(n+2) h3{font-size:clamp(2.3rem,5vw,3.2rem);color:#5b1428}.theme:nth-child(n+2) p{color:#45202c}.theme:nth-child(n+2) .when{color:#7a1936}
+.collage{position:relative;display:flex;align-items:center;padding:14px 0 18px;height:230px}
+.collage>*{flex:none;transition:transform .4s}
+.collage img{width:29%;height:180px;object-fit:cover;object-position:50% 20%;border:6px solid #fff;border-radius:6px;box-shadow:0 14px 26px -12px rgba(60,0,25,.6)}
+.collage b{position:relative;z-index:2;background:#fff;color:#8c1a44;font-family:var(--display);font-style:italic;font-weight:600;font-size:1.25rem;padding:5px 13px;border-radius:4px;margin:0 -34px}
+.collage>:nth-child(1){transform:rotate(-7deg)}.collage>:nth-child(2){transform:rotate(5deg) translateY(66px)}.collage>:nth-child(3){transform:rotate(3deg) translateY(-8px)}.collage>:nth-child(4){transform:rotate(-6deg) translateY(-62px)}.collage>:nth-child(5){transform:rotate(7deg) translateY(6px)}
+.theme.now:hover .collage>:nth-child(odd){transform:rotate(0)}
+.js .chats .chat p{opacity:0}.js .chats .chat.ya p{opacity:1;animation:llega .45s cubic-bezier(.2,1.3,.4,1) both}.js .chats .chat.ya p:nth-of-type(2){animation-delay:.18s}.js .chats .chat.ya p:nth-of-type(3){animation-delay:.36s}.js .chats .chat.ya p:nth-of-type(4){animation-delay:.54s}.js .chats .chat.ya p:nth-of-type(n+5){animation-delay:.72s}
+.ba{position:relative;overflow:hidden;border-radius:24px;border:6px solid #fff;max-width:470px;margin:0 auto;aspect-ratio:423/640;--x:50%;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .ba-a{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba i{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff}
+.ba i::after{content:"‹ ›";position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:var(--hot);color:#fff;font:600 1.3rem/50px var(--body);text-align:center;border:3px solid #fff;box-sizing:border-box;line-height:44px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba input:focus-visible~small{outline:3px solid var(--pink)}
+.ba small{position:absolute;bottom:14px;background:#fff;color:var(--berry-deep);font-weight:700;font-size:.9rem;border-radius:99px;padding:6px 13px;pointer-events:none}.ba .l{left:14px}.ba .r{right:14px;background:var(--hot);color:#fff}
+.me-media .kgbig{z-index:2;background:var(--melo);font-size:2.1rem;right:max(0px,calc(50% - 250px));top:-18px;transform:rotate(6deg)}
+.final{background:linear-gradient(160deg,var(--hot),#7d1a3f)}.final h2{font-size:clamp(2.7rem,8vw,5.4rem)}.final p{color:#ffe6ee;font-size:1.1rem}
+@media (prefers-reduced-motion:reduce){.hero-bg,.cinta div,.live p,.ciclo p,.chats p{animation:none!important}}
 </style>
 <meta property="og:title" content="Rebbe Club · No tienes que hacerlo sola">
 <meta property="og:description" content="La comunidad de Rebe para perder peso sin dietas imposibles.">
@@ -334,6 +385,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
   <section class="hero">
     <img class="hero-bg" src="img/rebe-gym.jpg" alt="Rebe entrenando en el gimnasio" width="1100" height="1682">
     <div class="wrap">
+      <div class="live" id="live" aria-hidden="true"></div>
       <div class="hero-text">
         <p class="kicker">Comunidad Rebbe Club</p>
         <h1>No tienes que hacerlo <em>sola.</em></h1>
@@ -343,11 +395,13 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
           <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span>
           <div><strong>+200 mujeres</strong><span>ya han dado el paso</span></div>
         </div>
-        <p class="hero-date">Próximo desafío: That Girl 2027, del 11 al 25 de enero</p>
+        <p class="hero-date" id="cuenta">Próximo desafío: That Girl 2027, del 11 al 25 de enero</p>
         <p class="founder">Rebeca · fundadora de Rebbe Club</p>
       </div>
     </div>
   </section>
+
+  <div class="cinta" aria-hidden="true"><div><span>That Girl 2027</span><span>tu vision board</span><span>sin pasar hambre</span><span>entrenos en casa o gym</span><span>club del libro</span><span>juntas</span><span>That Girl 2027</span><span>tu vision board</span><span>sin pasar hambre</span><span>entrenos en casa o gym</span><span>club del libro</span><span>juntas</span><span>That Girl 2027</span><span>tu vision board</span><span>sin pasar hambre</span><span>entrenos en casa o gym</span><span>club del libro</span><span>juntas</span><span>That Girl 2027</span><span>tu vision board</span><span>sin pasar hambre</span><span>entrenos en casa o gym</span><span>club del libro</span><span>juntas</span></div></div>
 
   <!-- VIDEO -->
   <section class="band video-band" id="video">
@@ -371,18 +425,19 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
 
   <!-- TE SUENA -->
   <section class="band">
-    <div class="wrap cycle-grid">
+    <div class="wrap">
       <div class="head">
         <p class="eyebrow">¿Te suena?</p>
         <h2>El ciclo de siempre, <em>otra vez desde cero.</em></h2>
       </div>
       <div>
-        <ol class="loop">
-          <li><span>Lunes</span>Empiezas con todas las ganas.</li>
-          <li><span>Día 10</span>Te saltas un entreno, luego otro.</li>
-          <li><span>Día 14</span>Comes algo "prohibido" y te sientes fatal.</li>
-          <li><span>Día 15</span>Lo dejas y te prometes empezar el lunes.</li>
+        <ol class="ciclo" id="ciclo">
+          <li class="on"><span>Lunes</span><p data-b="Entrenas 20 minutos. Ya cuenta.">Empiezas con todas las ganas.</p></li>
+          <li><span>Día 10</span><p data-b="Te saltas un entreno. Lo cuentas en el grupo y al siguiente vuelves.">Te saltas un entreno, luego otro.</p></li>
+          <li><span>Día 14</span><p data-b="Comes pizza y la disfrutas. En la siguiente comida, al plan.">Comes algo "prohibido" y te sientes fatal.</p></li>
+          <li><span>Día 15</span><p data-b="Terminas el desafío. Y el lunes no empiezas: sigues.">Lo dejas y te prometes empezar el lunes.</p></li>
         </ol>
+        <button type="button" class="btn btn-main" id="romper" aria-pressed="false">Romper el ciclo</button>
         <div class="hug"><strong>No es culpa tuya.</strong>No te falta fuerza de voluntad. Te falta un plan que encaje en tu vida y un grupo que no te deje sola.</div>
       </div>
     </div>
@@ -443,6 +498,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
           <div>
             <p class="when">Del 11 al 25 de enero · 15 días</p>
             <h3>That Girl 2027</h3>
+            <div class="collage" aria-hidden="true"><img src="img/rebe-gym.jpg" alt=""><b>mi meta</b><img src="img/app-mi2027-2027.jpg" alt=""><b>sin prisa</b><img src="img/rebe-sonrisa.jpg" alt=""></div>
             <p>Empezamos el año decidiendo qué quieres de verdad y convirtiéndolo en algo que haces cada día.</p>
             <ul>
               <li><b>Tu vision board</b><span>Lo haces el primer día, dentro de la app.</span></li>
@@ -619,9 +675,8 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
   <section class="me band" id="rebe">
     <div class="wrap me-grid">
       <div class="me-media">
-        <img class="change" src="img/rebe-antes-despues.jpg" alt="Rebe antes y después de perder 22 kilos" width="880" height="720">
+        <div class="ba" id="ba"><img src="img/rebe-despues.jpg" alt="Rebe después de perder 22 kilos" width="423" height="696"><img class="ba-a" src="img/rebe-antes.jpg" alt="Rebe antes" width="423" height="696"><i aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Mover entre el antes y el después"><small class="l">Antes</small><small class="r">Después</small></div>
         <span class="kgbig">−22 kg</span>
-        <img class="face" src="img/rebe-sonrisa.jpg" alt="Rebe sonriendo">
       </div>
       <div class="me-text">
         <p class="eyebrow">Quién está detrás</p>
@@ -706,6 +761,43 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
   box.querySelector('button').addEventListener('click',function(){box.close()});
   box.addEventListener('click',function(e){if(e.target===box)box.close()});
   document.getElementById('chatmore').addEventListener('click',function(){document.getElementById('chats').classList.add('all')});
+})();
+
+/* con vida */
+(function(){
+  var d=document,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;d.documentElement.classList.add('js');
+  // mensajes reales del grupo
+  var L=['Rebe da muchos trucos','Intento comer mejor sin sufrir','Es una comunidad muy sana','Chicas, qué ilusión 😍','No paso nada de hambre la verdad','Y sin pasar hambre! Jajaja','Acabo de alucinar que cómoda! 😱','Muy contenta y con muchas agujetas 🤣'],k=0,live=d.getElementById('live'),hero=d.querySelector('.hero'),ve=true;
+  function otro(){var p=d.createElement('p');p.textContent=L[k++%L.length];live.appendChild(p);while(live.children.length>3)live.removeChild(live.firstChild);}
+  otro();if(quieto){otro();otro();}else{setTimeout(otro,900);setTimeout(otro,2200);setInterval(function(){if(ve&&!d.hidden)otro()},3400);}
+  // cuenta atrás
+  var c=d.getElementById('cuenta'),ini=Date.parse('2027-01-11T00:00:00+01:00'),fin=Date.parse('2027-01-26T00:00:00+01:00'),base=c.textContent;
+  function tic(){var s=Math.floor((ini-Date.now())/1000);
+    if(s>0){var D=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);c.innerHTML='That Girl 2027 empieza en <b>'+(D?D+' d ':'')+h+' h '+m+' min '+(s%60)+' s</b>';}
+    else if(Date.now()<fin)c.textContent='That Girl 2027 ya ha empezado. Aún puedes entrar';
+    else c.textContent='Próximo desafío: Self Love Era, del 8 al 28 de febrero';}
+  tic();setInterval(tic,1000);
+  // solo se mueve lo que se ve
+  function mira(el,f,o){if(!('IntersectionObserver' in window)){f(true);return}new IntersectionObserver(function(e){e.forEach(function(x){f(x.isIntersecting,x.target)})},o||{threshold:.25}).observe(el)}
+  mira(hero,function(v){ve=v},{threshold:.1});
+  // el ciclo
+  var ci=d.getElementById('ciclo'),li=[].slice.call(ci.children),b=d.getElementById('romper'),n=0,vc=false,roto=false;
+  mira(ci,function(v){vc=v});
+  if(!quieto)setInterval(function(){if(!vc||roto)return;li[n].classList.remove('on');n=(n+1)%4;li[n].classList.add('on')},1500);
+  b.addEventListener('click',function(){roto=!roto;ci.classList.toggle('roto',roto);b.setAttribute('aria-pressed',roto);b.textContent=roto?'Ver el ciclo de siempre':'Romper el ciclo';
+    li.forEach(function(x){var p=x.querySelector('p'),t=p.textContent,q=p.cloneNode();q.textContent=p.dataset.b;q.dataset.b=t;p.replaceWith(q)})});
+  // los móviles
+  var ap=d.querySelector('.apps'),fg=[].slice.call(ap.children),a=2,va=false,man=false;
+  function pon(i){fg[a].classList.remove('act');a=i;fg[a].classList.add('act')}
+  pon(2);mira(ap,function(v){va=v});fg.forEach(function(f,i){f.addEventListener('click',function(){man=true;pon(i)})});
+  if(!quieto)setInterval(function(){if(va&&!man&&innerWidth>900)pon((a+1)%fg.length)},2600);
+  // los mensajes aparecen
+  d.querySelectorAll('.chat').forEach(function(x){mira(x,function(v){if(v)x.classList.add('ya')},{threshold:.05})});
+  // antes y después
+  var ba=d.getElementById('ba'),r=ba.querySelector('input'),tocado=false;
+  function x(v){ba.style.setProperty('--x',v+'%')}
+  r.addEventListener('input',function(){tocado=true;x(r.value)});
+  mira(ba,function(v){if(!v||tocado||quieto)return;tocado=true;var t0=performance.now();(function paso(t){var q=Math.min(1,(t-t0)/2600),y=50+38*Math.sin(q*Math.PI*2);x(y);r.value=y;if(q<1)requestAnimationFrame(paso)})(t0)},{threshold:.5});
 })();
 </script>
 
