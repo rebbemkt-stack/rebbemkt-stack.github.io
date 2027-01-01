@@ -114,12 +114,12 @@ nav .btn{padding:9px 16px;font-size:.88rem}
 
 /* dentro */
 .inside{background:var(--blush)}
-.apps{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px);margin:40px auto 0;max-width:900px}
-.apps figure{margin:0;flex:0 1 260px;text-align:center}
-.apps figure.mid{flex-basis:290px}
+.apps{display:flex;justify-content:center;align-items:flex-start;gap:clamp(12px,1.8vw,24px);margin:40px auto 0;max-width:1160px}
+.apps figure{margin:34px 0 0;flex:0 1 210px;text-align:center}
+.apps figure.mid{flex-basis:244px;margin-top:0}
 .app-phone{background:#2b2228;padding:7px;border-radius:clamp(20px,4vw,38px);box-shadow:0 24px 50px -18px rgba(43,22,32,.55)}
 .app-phone img{width:100%;aspect-ratio:9/18;object-fit:cover;object-position:top;border-radius:clamp(14px,3.2vw,31px)}
-@media (max-width:620px){.apps{justify-content:flex-start;align-items:flex-end;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:0 20px 8px;scroll-padding:0 20px;scrollbar-width:none}.apps::-webkit-scrollbar{display:none}.apps figure,.apps figure.mid{flex:0 0 62%;scroll-snap-align:center}}
+@media (max-width:900px){.apps{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:0 20px 8px;scroll-padding:0 20px;scrollbar-width:none}.apps::-webkit-scrollbar{display:none}.apps figure,.apps figure.mid{flex:0 0 min(62%,250px);margin-top:0;scroll-snap-align:center}}
 .apps figcaption{font-family:var(--display);color:var(--berry-deep);font-size:clamp(1rem,2.4vw,1.35rem);margin-top:12px}
 .screen-cap{font-size:.9rem;color:var(--muted);margin:14px auto 0;max-width:1000px;text-align:center}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 32px;margin-top:48px}
@@ -397,9 +397,11 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
         <p class="lead">En cuanto te activo la cuenta entras en <b>la app del club</b>, con tus entrenos, tu dieta, las clases y tu evolución, y en los grupos de WhatsApp.</p>
       </div>
       <div class="apps" aria-label="La app de Rebbe Club en el móvil">
-        <figure><div class="app-phone"><img src="img/app-entreno.jpg" alt="Pantalla de Entreno de la app: días A, B y C, con botón para iniciar el entreno" width="900" height="1948" loading="lazy"></div><figcaption>Entreno</figcaption></figure>
-        <figure class="mid"><div class="app-phone"><img src="img/app-dieta.jpg" alt="Pantalla de Dieta de la app: plan de 1500 kcal con el desayuno y sus opciones" width="900" height="1948" loading="lazy"></div><figcaption>Dieta</figcaption></figure>
-        <figure><div class="app-phone"><img src="img/app-clases.jpg" alt="Pantalla de Clases de la app: material nuevo y cursos" width="900" height="1948" loading="lazy"></div><figcaption>Clases</figcaption></figure>
+        <figure><div class="app-phone"><img src="img/app-desafio-2027.jpg" alt="Desafío That Girl 2027 en la app, con el minidesafío del día" width="780" height="1560" loading="lazy"></div><figcaption>Desafío</figcaption></figure>
+        <figure><div class="app-phone"><img src="img/app-entreno-2027.jpg" alt="Pantalla de Entreno de la app, con los días y el botón para empezar" width="780" height="1560" loading="lazy"></div><figcaption>Entreno</figcaption></figure>
+        <figure class="mid"><div class="app-phone"><img src="img/app-mi2027-2027.jpg" alt="Mi 2027 en la app: tus hábitos, metas y vision board" width="780" height="1560" loading="lazy"></div><figcaption>Mi 2027</figcaption></figure>
+        <figure><div class="app-phone"><img src="img/app-dieta-2027.jpg" alt="Pantalla de Dieta de la app: plan de 1500 kcal con el desayuno y sus opciones" width="780" height="1560" loading="lazy"></div><figcaption>Dieta</figcaption></figure>
+        <figure><div class="app-phone"><img src="img/app-clases-2027.jpg" alt="Pantalla de Clases de la app, con el club del libro y los cursos" width="780" height="1560" loading="lazy"></div><figcaption>Clases y libro</figcaption></figure>
       </div>
       <p class="screen-cap">La app del club por dentro. La guardas en la pantalla de inicio de tu móvil y la abres como cualquier app.</p>
       
