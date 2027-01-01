@@ -131,6 +131,26 @@ nav .btn{padding:9px 16px;font-size:.88rem}
 @media (max-width:860px){.pillars{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.pillars{grid-template-columns:1fr}.devices{padding-right:22%}.phone{width:38%}.lesson ul{display:none}}
 
+/* desafios por tematica */
+.themes{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:36px}
+.theme{border-radius:26px;padding:clamp(24px,3.4vw,36px);display:grid;gap:12px;align-content:start;background:var(--blush)}
+.theme h3{font-size:clamp(1.6rem,3.4vw,2.1rem);font-weight:600}
+.theme .when{font-weight:600;color:var(--berry);font-size:.98rem}
+.theme p{color:var(--muted);max-width:52ch}
+.theme .ment{color:var(--ink)}
+.theme.now{grid-row:span 2;background:var(--berry-deep);color:#fff;align-content:space-between;gap:24px}
+.theme.now>div{display:grid;gap:14px}
+.theme.now h3{font-size:clamp(2.5rem,7vw,4rem)}
+.theme.now .when{color:var(--pink)}
+.theme.now p{color:#f8dfe7}
+.theme.now ul{margin:0;padding:0;list-style:none;display:grid;border-top:1px solid rgba(255,255,255,.2)}
+.theme.now li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.theme.now li b{display:block;color:#fff}
+.theme.now li span{color:#f3d6df;font-size:.98rem}
+.theme .btn{justify-self:start}
+@media (max-width:820px){.themes{grid-template-columns:1fr}.theme.now{grid-row:auto}}
+@media (max-width:480px){.theme .btn{justify-self:stretch}}
+
 /* pasos */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,32px);margin-top:36px}
 .step{border-top:2px solid var(--berry);padding-top:18px;display:grid;gap:8px}
@@ -280,6 +300,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
     <a class="logo" href="#top" aria-label="Rebbe Club, inicio"><img src="img/logo-pink.png" alt="Rebbe Club" width="408" height="245"></a>
     <nav>
       <a href="#dentro">Qué incluye</a>
+      <a href="#desafios">Desafíos</a>
       <a href="#resultados">Resultados</a>
       <a href="#planes">Planes</a>
       <a href="#rebe">Quién soy</a>
@@ -302,7 +323,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
           <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span>
           <div><strong>+200 mujeres</strong><span>ya han dado el paso</span></div>
         </div>
-        <p class="hero-date">Próximo desafío: 11 de enero · 15 días</p>
+        <p class="hero-date">Próximo desafío: That Girl 2027, del 11 al 25 de enero</p>
         <p class="founder">Rebeca · fundadora de Rebbe Club</p>
       </div>
     </div>
@@ -365,8 +386,8 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
       <div class="pillars">
         <div><h3>Dietas sin prohibiciones</h3><p>Cada mes, varios planes de nuestra nutricionista. En la app los ves por comidas, con opciones y lista de la compra.</p></div>
         <div><h3>Entrenos desde cero</h3><p>Rutinas para casa o gimnasio de 3 o 5 días, con vídeo de cada ejercicio, HIIT y directos. No necesitas experiencia.</p></div>
-        <div><h3>Directo conmigo cada mes</h3><p>Resolvemos dudas, revisamos el mes y ajustamos. Se quedan grabados.</p></div>
-        <div><h3>Desafío mensual con premios</h3><p>Calendario del mes con minidesafíos cada semana para que no pierdas el ritmo.</p></div>
+        <div><h3>Directos y mentoría cada mes</h3><p>Dos directos conmigo y una mentoría con el tema del desafío. Se quedan grabados.</p></div>
+        <div><h3>Desafío mensual con premios</h3><p>Cada mes, una temática distinta y un minidesafío cada día para que no pierdas el ritmo.</p></div>
         <div><h3>Grupo privado</h3><p>Un grupo de avisos y otro para hablar entre vosotras y animaros cada día.</p></div>
         <div><h3>Tu evolución en la app</h3><p>Registra tus pesos, medidas, fotos y hábitos, y desbloquea premios con tu constancia.</p></div>
       </div>
@@ -382,6 +403,45 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
           <li>Stickers para tus historias</li>
           <li>Cupones de descuento en marcas</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESAFIOS POR TEMATICA -->
+  <section class="band" id="desafios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Los próximos desafíos</p>
+        <h2>Cada mes, un desafío <em>con su temática.</em></h2>
+        <p class="lead">Dieta, entrenos y un minidesafío cada día. Y la mentoría del mes va de lo mismo que estás trabajando.</p>
+      </div>
+      <div class="themes">
+        <article class="theme now">
+          <div>
+            <p class="when">Del 11 al 25 de enero · 15 días</p>
+            <h3>That Girl 2027</h3>
+            <p>Empezamos el año decidiendo qué quieres de verdad y convirtiéndolo en algo que haces cada día.</p>
+            <ul>
+              <li><b>Tu vision board</b><span>Lo haces el primer día, dentro de la app.</span></li>
+              <li><b>Lo que dejas atrás y lo que empiezas</b><span>Un solo cambio, para no agobiarte.</span></li>
+              <li><b>La regla de los 5 minutos</b><span>Para los días que no tienes ganas.</span></li>
+              <li><b>Mentoría de metas</b><span>Cómo elegir las tuyas y cumplirlas.</span></li>
+            </ul>
+          </div>
+          <a class="btn btn-pink" href="#planes" data-goatcounter-click="desafio-enero">Quiero hacer este desafío</a>
+        </article>
+        <article class="theme">
+          <p class="when">Del 8 al 28 de febrero · 21 días</p>
+          <h3>Self Love Era</h3>
+          <p>Cuidarte sin castigarte. Una cita contigo cada semana y una carta a tu cuerpo en San Valentín.</p>
+          <p class="ment"><b>Mentoría:</b> cómo dejar de machacarte cuando un día no sale.</p>
+        </article>
+        <article class="theme">
+          <p class="when">Del 8 al 28 de marzo · 21 días</p>
+          <h3>Pure Focus</h3>
+          <p>Eliges una sola cosa y la haces bien. Menos ruido, menos móvil y más constancia.</p>
+          <p class="ment"><b>Mentoría:</b> cómo seguir cuando se van las ganas.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -485,7 +545,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
       <ul class="all">
         <li>Dietas y entrenos para perder peso</li>
         <li>Clases de dieta, déficit y compra</li>
-        <li>Directo conmigo cada mes</li>
+        <li>Directos y mentoría conmigo cada mes</li>
         <li>Desafío mensual con premios</li>
         <li>Grupo privado de WhatsApp</li>
         <li>Acceso a la app en cuanto te activo la cuenta</li>
@@ -529,7 +589,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
         <div class="facts">
           <div><strong>−22 kg</strong><span>mi propio cambio</span></div>
           <div><strong>+200</strong><span>mujeres han pasado por el club</span></div>
-          <div><strong>1 al mes</strong><span>directo conmigo</span></div>
+          <div><strong>3 al mes</strong><span>directos conmigo</span></div>
         </div>
         <p class="sign">Te espero dentro, Rebe</p>
       </div>
@@ -561,7 +621,7 @@ footer .legal{flex-basis:100%;font-size:.8rem;color:#c9a0b0}
     <div class="wrap">
       <img class="logo-big" src="img/logo-pink.png" alt="Rebbe Club" width="408" height="245">
       <h2>Tu cambio puede ser <em>el siguiente.</em></h2>
-      <p>Más de 200 mujeres ya han dado el paso. El desafío de enero empieza el lunes 11.</p>
+      <p>Más de 200 mujeres ya han dado el paso. That Girl 2027 empieza el lunes 11 de enero.</p>
       <div class="btns">
         <a class="btn btn-pink" href="#planes" data-goatcounter-click="final-entrar">Quiero entrar</a>
         <a class="btn btn-ghost" href="https://wa.link/a76z7a" target="_blank" rel="noopener" data-goatcounter-click="final-whatsapp">Escribirme por WhatsApp</a>
